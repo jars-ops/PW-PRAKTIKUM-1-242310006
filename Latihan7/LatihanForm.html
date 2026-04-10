@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LatihanForm</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+            background-color: maroon;
+        }
+        .form-container {
+            background-color: rgb(218, 218, 218);
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px black;
+        }
+        h2 {
+            border-bottom: 2px solid black;
+            padding-bottom: 10px;
+        }
+        table {
+            width: 100%;
+        }
+        td {
+            padding: 8px 0;
+            vertical-align: top;
+        }
+        input[type="text"],
+        input[type="email"],
+        input[type="password"],
+        input[type="date"],
+        textarea {
+            width: 95%;
+            padding: 8px;
+            border-radius: 4px;
+        }
+        .button-group {
+            margin-top: 15px;
+        }
+        input[type="submit"] {
+            background-color: rgb(19, 230, 8);
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        input[type="reset"] {
+            background-color: red;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        input[type="submit"]:hover { background-color: green; }
+        input[type="reset"]:hover { background-color: maroon; }
+    </style>
+</head>
+<body>
+
+<div class="form-container">
+    <h2>Form Data Mahasiswa</h2>
+    <form action="#" method="post">
+        <table>
+            <tr>
+                <td><label for="npm">NPM</label></td>
+                <td><input type="text" id="npm" name="npm" placeholder="Masukkan NPM" required></td>
+            </tr>
+            <tr>
+                <td><label for="fullname">Fullname</label></td>
+                <td><input type="text" id="fullname" name="fullname" placeholder="Nama Lengkap" required></td>
+            </tr>
+            <tr>
+                <td><label for="email">Email</label></td>
+                <td><input type="email" id="email" name="email" placeholder="Masukkan Email Anda" required></td>
+            </tr>
+            <tr>
+                <td><label for="password">Password</label></td>
+                <td><input type="password" id="password" name="password" required></td>
+            </tr>
+            <tr>
+                <td><label for="place_birth">Place Birth</label></td>
+                <td><input type="text" id="place_birth" name="place_birth"></td>
+            </tr>
+            <tr>
+                <td><label for="birthdate">Birthdate</label></td>
+                <td><input type="date" id="birthdate" name="birthdate"></td>
+            </tr>
+            <tr>
+                <td>Gender</td>
+                <td>
+                    <input type="radio" id="male" name="gender" value="Male">
+                    <label for="male">Male</label>
+                    <input type="radio" id="female" name="gender" value="Female">
+                    <label for="female">Female</label>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="address">Address</label></td>
+                <td><textarea id="address" name="address" rows="4"></textarea></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td class="button-group">
+                    <input type="submit" value="Save">
+                    <input type="reset" value="Clear">
+                </td>
+            </tr>
+        </table>
+    </form>
+</div>
+
+</body>
+</html>

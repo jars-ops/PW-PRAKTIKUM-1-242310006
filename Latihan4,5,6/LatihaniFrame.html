@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latihan Iframe, Block dan Inline</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        .table {
+            border: 1px dotted gray;
+            padding: 20px;
+            max-width: 900px;
+        }
+        .career-section {
+            display: flex;
+            justify-content: space-around;
+            text-align: left;
+            margin-bottom: 40px;
+        }
+        .career-column {
+            width: 30%;
+        }
+        .header-box {
+            border: 2px solid #333;
+            padding: 10px;
+            text-align: center;
+            font-weight: bold;
+            min-height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+        }
+        .lang-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+        .lang-item img {
+            width: 30px;
+            height: 30px;
+            margin-right: 15px;
+        }
+        iframe {
+            width: 100%;
+            height: 300px;
+            border: 1px solid black;
+        }
+        .wiki-frame {
+            width: 100%;
+            height: 400px;
+            border: 1px solid black;
+        }
+        h2 {
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="table">
+        <h1>Programming Language Base on Career</h1>
+
+        <div class="career-section">
+            <div class="career-column">
+                <div class="header-box">Front-end Web<br>Development</div>
+                <div class="lang-item"><img src="https://cdn.worldvectorlogo.com/logos/javascript-1.svg" alt="JS"> JavaScript</div>
+                <div class="lang-item"><img src="https://cdn.worldvectorlogo.com/logos/elm.svg" alt="Elm"> Elm</div>
+                <div class="lang-item"><img src="https://cdn.worldvectorlogo.com/logos/typescript.svg" alt="TS"> TypeScript</div>
+            </div>
+
+            <div class="career-column">
+                <div class="header-box">Back-end Web<br>Development</div>
+                <div class="lang-item"><img src="https://cdn.worldvectorlogo.com/logos/javascript-1.svg" alt="JS"> JavaScript</div>
+                <div class="lang-item"><img src="https://cdn.worldvectorlogo.com/logos/scala-4.svg" alt="Scala"> Scala</div>
+                <div class="lang-item"><img src="https://cdn.worldvectorlogo.com/logos/go-6.svg" alt="Go"> Go</div>
+                <div class="lang-item"><img src="https://cdn.worldvectorlogo.com/logos/ruby.svg" alt="Ruby"> Ruby</div>
+                <div class="lang-item"><img src="https://cdn.worldvectorlogo.com/logos/python-5.svg" alt="Python"> Python</div>
+            </div>
+
+            <div class="career-column">
+                <div class="header-box">Mobile Development</div>
+                <div class="lang-item"><img src="https://cdn.worldvectorlogo.com/logos/javascript-1.svg" alt="JS"> JavaScript</div>
+                <div class="lang-item"><img src="https://cdn.worldvectorlogo.com/logos/java-4.svg" alt="Java"> Java</div>
+                <div class="lang-item"><img src="https://cdn.worldvectorlogo.com/logos/objective-c.svg" alt="Obj-C"> Objective C</div>
+                <div class="lang-item"><img src="https://cdn.worldvectorlogo.com/logos/swift-15.svg" alt="Swift"> Swift</div>
+            </div>
+        </div>
+
+        <h2>Top 10 Programming Language in 2022</h2>
+        <iframe src="LatihanList.html" title="Iframe to LatihanList"></iframe>
+
+        <h2>List of programming languages from Wikipedia</h2>
+        <iframe class="wiki-frame" src="https://en.wikipedia.org/wiki/List_of_programming_languages" title="Wikipedia List"></iframe>
+    </div>
+
+</body>
+</html>
